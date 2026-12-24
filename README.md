@@ -1,6 +1,6 @@
 # CodeAGame2Website
 
-Website: [codeagame2.net](codeagame2.net)
+Website: [codeagame2.net](https://codeagame2.net/)
 
 The introductory webpage for the "Code-a-Game 2 – A Step UP" class. 
 
